@@ -1,4 +1,4 @@
-## Jessica Gramp
+### Jessica Gramp
 Digital Education Advisor, University College London (UCL)
 MUGGLx coordinator (shared)
 
