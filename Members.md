@@ -5,6 +5,9 @@ Digital Education Advisor, University College London (UCL)
 
 MUGGLx coordinator (shared)
 
+**Experience:**
+Moodle plugin development, Moodle theme development, PHP, Java, JavaScript, Accessibility design, CSS
+
 **Project interests:**
 
 Assessment, UI, Analytics, Mobile
