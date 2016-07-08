@@ -1,5 +1,5 @@
 ### Jessica Gramp
-![Jess Gramp](https://avatars0.githubusercontent.com/u/8575694?v=3&s=460)
+![Jess Gramp](https://avatars2.githubusercontent.com/u/8575694?v=3&u=c316f7ec6b112cb84effa921b4b6e3dbf7fb476e&s=140)
 Digital Education Advisor, University College London (UCL)
 MUGGLx coordinator (shared)
 
