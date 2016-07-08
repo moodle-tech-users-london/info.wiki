@@ -9,7 +9,6 @@ MUGGLx coordinator (shared)
 Moodle plugin development, Moodle theme development, PHP, Java, JavaScript, Accessibility design, CSS
 
 **Project interests:**
-
 Assessment, UI, Analytics, Mobile
 
 **Projects:**
