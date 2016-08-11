@@ -43,6 +43,7 @@ VLE Manager, Royal Veterinary College (RVC)
 **Project interests:**
 * Assessment (e.g. Coursework, Feedback delivery, ...)
 * UI/UX (e.g. Content layout for students & navigating through huge amounts of content, making it easier for staff to edit content)
+* [User Tours](https://moodle.org/plugins/local_usertours) (i.e. simpler way of introducing how things work in Moodle - meant to go in [core for 3.2](https://tracker.moodle.org/browse/MDL-55321) )
 * Mobile (e.g. Look at offline capabilities in CampusM Moodle integration)
 
 **Projects:**
